@@ -12,3 +12,5 @@ Hello guys 👋
  Draw svg map using `<path>`.
 
  Multiple independent graphs can now be treated as a single object.
+ 
+![demo video](https://user-images.githubusercontent.com/82355456/222423753-86b36110-dba4-43f8-acbb-8ce5aba9e2e2.mov)
